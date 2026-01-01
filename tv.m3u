@@ -1,0 +1,28 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-id="TRT1" group-title="Türkiye",TRT 1
+https://tv-trt1.medya.trt.com.tr/master.m3u8
+
+#EXTINF:-1 tvg-id="TRTHaber" group-title="Türkiye",TRT Haber
+https://tv-trthaber.medya.trt.com.tr/master.m3u8
+
+#EXTINF:-1 tvg-id="TRTSpor" group-title="Türkiye",TRT Spor
+https://tv-trtspor.medya.trt.com.tr/master.m3u8
+
+#EXTINF:-1 tvg-id="TRTWorld" group-title="Haber",TRT World
+https://tv-trtworld.medya.trt.com.tr/master.m3u8
+
+#EXTINF:-1 tvg-id="DW" group-title="Haber",DW English
+https://dwstream3-lh.akamaihd.net/i/dwstream3_live@124430/master.m3u8
+
+#EXTINF:-1 tvg-id="France24" group-title="Haber",France 24 English
+https://static.france24.com/live/F24_EN_LO_HLS/live_web.m3u8
+
+#EXTINF:-1 tvg-id="AlJazeera" group-title="Haber",Al Jazeera English
+https://live-hls-web-aje.getaj.net/AJE/01.m3u8
+
+#EXTINF:-1 tvg-id="Euronews" group-title="Haber",Euronews English
+https://rakuten-euronews-1-dk.samsung.wurl.com/manifest/playlist.m3u8
+
+#EXTINF:-1 tvg-id="NASA" group-title="Belgesel",NASA TV
+https://ntv1-usge.streaming.live/nasatv/playlist.m3u8
